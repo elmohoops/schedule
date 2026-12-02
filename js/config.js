@@ -31,7 +31,7 @@ export const CONFIG = {
             shortName: "F",
             color: "#8B5CF6",
             id: "ae85c9c65997b1865730a768f565824c72d0341cdaf127ccf99236c683f5da94@group.calendar.google.com",
-            enabled: false
+            enabled: true
         },
     
         froshSoph: {
@@ -40,7 +40,7 @@ export const CONFIG = {
             shortName: "FS",
             color: "#2F80ED",
             id: "8vufl29g9kca99hc9rifrm9s50@group.calendar.google.com",
-            enabled: true
+            enabled: false
         },
 
         teamEvents: {
